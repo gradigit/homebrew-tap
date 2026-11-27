@@ -1,10 +1,10 @@
 class Confetti < Formula
   desc "Lightweight, high-performance confetti animation for macOS"
   homepage "https://github.com/gradigit/confetti"
-  url "https://github.com/gradigit/confetti/releases/download/v1.3.0/confetti-1.3.0.tar.gz"
-  sha256 "9abf0a8d7790f80264e8f7e526cdb39da7b9b94f1a6641ee6174f9dbc3f4362b"
+  url "https://github.com/gradigit/confetti/releases/download/v1.3.1/confetti-1.3.1.tar.gz"
+  sha256 "9fc03a72cef4f60d5befb3640d2614d5962b70a1db350aa7bb074f039d24cab4"
   license "MIT"
-  version "1.3.0"
+  version "1.3.1"
 
   depends_on :macos
 
@@ -13,6 +13,6 @@ class Confetti < Formula
   end
 
   test do
-    assert_match "confetti 1.3.0", shell_output("#{bin}/confetti --version")
+    assert_match "confetti 1.3.1", shell_output("#{bin}/confetti --version")
   end
 end
